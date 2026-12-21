@@ -123,3 +123,6 @@ The server was upgraded to Mongoose 9.13.6 to address the audit findings. This m
 ## ScreenShots
 <img width="960" height="504" alt="Screenshot 2026-12-21 234653" src="https://github.com/user-attachments/assets/695adc12-47b3-4059-ac12-66c134b41f80" />
 
+<img width="960" height="504" alt="Screenshot 2026-12-21 234729" src="https://github.com/user-attachments/assets/6cf7d5ec-06cc-44a6-ade6-9af31beeaaf5" />
+
+
